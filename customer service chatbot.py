@@ -1,13 +1,8 @@
-'''
-Experiment No: 05
-Title of Experiment: Develop an elementary chatbot for any suitable customer
-interaction application'''
-
 
 import nltk
 from nltk.chat.util import Chat, reflections
 
-# Define patterns and responses
+
 pairs = [
     [r"hi|hello|hey", 
      ["Hello! Welcome to our service. How can I help you today?", 
@@ -55,3 +50,4 @@ if __name__ == "__main__":
     nltk.download('punkt')  # Required for tokenization
     chatbot = CustomChat(pairs, reflections)
     chatbot.converse()
+
